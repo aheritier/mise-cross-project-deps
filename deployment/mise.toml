@@ -1,0 +1,10 @@
+[tasks.deploy-all]
+depends = [
+  "../api:build",
+  "../frontend:build", 
+  "deploy-infrastructure"
+]
+run = "echo 'All services deployed'"
+
+[tasks.deploy-infrastructure]
+run = "echo 'Deploy infra'"
